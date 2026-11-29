@@ -1,4 +1,4 @@
 <!--QUOTE_START-->
-"Debugging becomes significantly easier if you first admit that you are the problem. – William Laeder"
+"Programming is the art of algorithm design and the craft of debugging errant code. – Ellen Ullman"
 <!--QUOTE_END-->
 
