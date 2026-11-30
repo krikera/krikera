@@ -1,4 +1,4 @@
 <!--QUOTE_START-->
-"Programming is the art of algorithm design and the craft of debugging errant code. – Ellen Ullman"
+"Optimism is an occupational hazard of programming: feedback is the treatment. – Kent Beck"
 <!--QUOTE_END-->
 
