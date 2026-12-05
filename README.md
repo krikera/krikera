@@ -1,4 +1,4 @@
 <!--QUOTE_START-->
-"The best error message is the one that never shows up. – Thomas Fuchs"
+"Walking on water and developing software from a specification are easy if both are frozen. – Edward V. Berard"
 <!--QUOTE_END-->
 
