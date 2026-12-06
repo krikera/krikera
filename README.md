@@ -1,4 +1,4 @@
 <!--QUOTE_START-->
-"Walking on water and developing software from a specification are easy if both are frozen. – Edward V. Berard"
+"Deleted code is debugged code. – Jeff Sickel"
 <!--QUOTE_END-->
 
