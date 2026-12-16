@@ -1,4 +1,4 @@
 <!--QUOTE_START-->
-"Code is like humor. When you have to explain it, it’s bad. – Cory House"
+"First, solve the problem. Then, write the code. – John Johnson"
 <!--QUOTE_END-->
 
