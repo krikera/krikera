@@ -1,4 +1,4 @@
 <!--QUOTE_START-->
-"Code is like a love letter: it’s better when it’s elegant. – Unknown"
+"First, solve the problem. Then, write the code. – John Johnson"
 <!--QUOTE_END-->
 
