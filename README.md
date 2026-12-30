@@ -1,4 +1,4 @@
 <!--QUOTE_START-->
-"Programming isn’t about what you know; it’s about what you can figure out. – Chris Pine"
+"Simplicity is the ultimate sophistication. – Leonardo da Vinci"
 <!--QUOTE_END-->
 
